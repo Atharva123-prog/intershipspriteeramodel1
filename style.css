@@ -1,0 +1,326 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Work Sans',sans-serif}
+html{scroll-behavior:smooth}
+body{color:#292E3D}
+.desktop{max-width:1440px;margin:auto}
+
+/* HEADER */
+header{
+  height:80px;padding:0 112px;
+  display:flex;justify-content:space-between;align-items:center
+}
+.logo{font-size:24px;font-weight:700;color:#2947A9}
+nav a{margin-left:32px;text-decoration:none;color:#14171F}
+nav a:last-child{color:#F9995D}
+
+/* HERO */
+.hero{
+  height:646px;position:relative;
+  background:linear-gradient(90deg,rgba(255,255,255,.95)25%,transparent 70%),
+  url("https://images.unsplash.com/photo-1503387762-592deb58ef4e") center/cover
+}
+.hero h1{
+  position:absolute;left:112px;top:220px;
+  font-size:72px;font-weight:600
+}
+
+/* FEATURE CARD */
+.feature-card{
+  position:absolute;right:0;bottom:40px;
+  width:416px;background:#3559C7;color:#fff;padding:24px
+}
+
+/* SECTIONS */
+section{padding:80px 112px}
+h2{text-align:center;font-size:36px;margin-bottom:40px}
+
+/* REPUTATION */
+.reputation{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:40px
+}
+.rep-box{
+  border:1px solid #E0E3EB;padding:30px
+}
+.rep-box h3{margin-bottom:12px}
+
+/* ABOUT */
+#about{position:relative}
+#about img{height:800px;width:902px;max-width:100%}
+.about-card{
+  position:absolute;right:112px;top:150px;
+  width:488px;background:#2947A9;color:#fff;padding:40px
+}
+.about-card button{
+  margin-top:20px;padding:12px 20px;
+  border:none;background:#fff;color:#2947A9
+}
+
+/* SERVICES */
+#services{background:#F6F8F7}
+.service-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:40px
+}
+.service{
+  height:180px;background:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:500
+}
+.service.active{background:#2947A9;color:#fff}
+
+/* EXPERIENCE */
+#experience{display:flex;gap:40px}
+.exp-left{
+  flex:2;display:grid;
+  grid-template-columns:repeat(2,1fr);gap:30px
+}
+.exp-box{
+  border:1px solid #E0E3EB;padding:30px;text-align:center
+}
+.exp-right{
+  flex:1;background:#2947A9;color:#fff;
+  display:flex;align-items:center;justify-content:center;text-align:center
+}
+
+/* CONSULTATION */
+#consultation{
+  height:300px;position:relative;color:#fff;
+  background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+  url("https://images.unsplash.com/photo-1504307651254-35680f356dfd") center/cover
+}
+#consultation h2{text-align:left}
+.cta-box{
+  position:absolute;right:112px;top:100px;
+  background:#fff;color:#292E3D;padding:20px
+}
+
+/* PROJECTS SLIDER */
+.slider-wrap{position:relative}
+.slider{
+  display:flex;gap:30px;overflow:hidden;scroll-behavior:smooth
+}
+.project{min-width:360px;box-shadow:0 0 15px rgba(0,0,0,.1)}
+.project img{width:100%;height:240px;object-fit:cover}
+.slider-btn{
+  position:absolute;top:40%;
+  width:40px;height:40px;border:none;
+  background:#2947A9;color:#fff;cursor:pointer
+}
+.prev{left:-60px}
+.next{right:-60px}
+
+/* CONTACT */
+#contact{background:#F6F8F7}
+form{
+  max-width:600px;margin:auto;
+  display:grid;grid-template-columns:1fr 1fr;gap:20px
+}
+input,textarea{padding:14px;border:1px solid #E0E3EB}
+textarea{grid-column:1/3}
+button.submit{
+  grid-column:1/3;padding:14px;
+  background:#2947A9;color:#fff;border:none
+}
+
+/* FOOTER */
+.footer{
+  background:#fff;
+  margin-top:80px
+}
+
+.footer-top{
+  padding:60px 112px;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start
+}
+
+.footer-left p,
+.footer-right p{
+  margin-bottom:16px;
+  font-size:16px
+}
+
+.footer-left span,
+.footer-right span{
+  color:#2947A9;
+  font-weight:600;
+  margin-right:8px
+}
+
+.footer-logo{
+  margin-top:30px;
+  font-size:28px;
+  color:#2947A9
+}
+
+.newsletter-box{
+  display:flex;
+  gap:10px;
+  margin:10px 0 30px
+}
+
+.newsletter-box input{
+  padding:12px;
+  width:220px;
+  border:1px solid #E0E3EB
+}
+
+.newsletter-box button{
+  padding:12px 20px;
+  background:#F9995D;
+  color:#fff;
+  border:none;
+  cursor:pointer
+}
+
+.social-icons{
+  display:flex;
+  gap:16px
+}
+
+.social-icons a{
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  background:#292E3D;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-decoration:none;
+  font-size:16px
+}
+
+.footer-bottom{
+  background:#2947A9;
+  color:#fff;
+  text-align:left;
+  padding:20px 112px;
+  font-size:14px
+}
+
+/* FOOTER RESPONSIVE */
+@media(max-width:900px){
+  .footer-top{
+    padding:40px 20px;
+    flex-direction:column;
+    gap:40px
+  }
+
+  .footer-bottom{
+    padding:20px;
+    text-align:center
+  }
+}
+/* EXACT EXPERIENCE SECTION (IMAGE MATCH) */
+
+.exp-section{
+  display:flex;
+  gap:80px;
+  align-items:center
+}
+
+.exp-left-new{
+  position:relative;
+  width:50%;
+  height:420px
+}
+
+.exp-card{
+  position:absolute;
+  width:260px;
+  background:#fff;
+  padding:24px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08)
+}
+
+.exp-card h1{
+  font-size:56px;
+  font-weight:700;
+  color:#292E3D
+}
+
+.exp-card p{
+  margin-top:8px;
+  font-size:16px;
+  color:#667299;
+  display:flex;
+  align-items:center;
+  gap:10px
+}
+
+.exp-card p span{
+  width:6px;
+  height:28px;
+  background:#F9995D;
+  display:inline-block
+}
+
+/* card positions (DITTO IMAGE) */
+.card-1{top:40px;left:30}
+.card-2{top:0;left:260px}
+.card-3{top:180px;left:260px}
+.card-4{top:240px;left:30}
+
+.exp-right-new{
+  width:50%
+}
+
+.exp-right-new h2{
+  text-align:left;
+  font-size:48px;
+  color:#2947A9;
+  margin-bottom:20px
+}
+
+.exp-right-new p{
+  color:#525B7A;
+  line-height:1.6;
+  margin-bottom:30px
+}
+
+.exp-right-new button{
+  padding:14px 28px;
+  background:#2947A9;
+  color:#fff;
+  border:none;
+  cursor:pointer
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:900px){
+  .exp-section{
+    flex-direction:column
+  }
+
+  .exp-left-new{
+    width:100%;
+    height:auto
+  }
+
+  .exp-card{
+    position:static;
+    margin-bottom:20px
+  }
+
+  .exp-right-new{
+    width:100%;
+    text-align:center
+  }
+
+  .exp-right-new h2{
+    text-align:center
+  }
+}
+
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  header{padding:20px;flex-direction:column}
+  nav a{margin:10px}
+  section{padding:60px 20px}
+  .hero h1{left:20px;font-size:42px}
+  .about-card{position:static;width:100%;margin-top:20px}
+  #experience{flex-direction:column}
+  .service-grid,.reputation{grid-template-columns:1fr}
+  .exp-left{grid-template-columns:1fr}
+  .slider-btn{display:none}
+}
